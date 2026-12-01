@@ -24,7 +24,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 
 ## Upstream pull requests applied
 
-164 pull requests, as of lab branch commit b65d251b (2026-11-29). This list is updated automatically.
+169 pull requests, as of lab branch commit c33cbffa (2026-11-30). This list is updated automatically.
 
 - GilgameshCaw/Caw#48
 - GilgameshCaw/Caw#68
@@ -32,8 +32,10 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#89
 - GilgameshCaw/Caw#90
 - GilgameshCaw/Caw#147
+- GilgameshCaw/Caw#148
 - GilgameshCaw/Caw#150
 - GilgameshCaw/Caw#151
+- GilgameshCaw/Caw#152
 - GilgameshCaw/Caw#153
 - GilgameshCaw/Caw#155
 - GilgameshCaw/Caw#156
@@ -63,6 +65,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#204
 - GilgameshCaw/Caw#205
 - GilgameshCaw/Caw#206
+- GilgameshCaw/Caw#207
 - GilgameshCaw/Caw#208
 - GilgameshCaw/Caw#209
 - GilgameshCaw/Caw#212
@@ -119,6 +122,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#291
 - GilgameshCaw/Caw#293
 - GilgameshCaw/Caw#294
+- GilgameshCaw/Caw#298
 - GilgameshCaw/Caw#301
 - GilgameshCaw/Caw#302
 - GilgameshCaw/Caw#303
@@ -159,6 +163,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#377
 - GilgameshCaw/Caw#378
 - GilgameshCaw/Caw#379
+- GilgameshCaw/Caw#380
 - GilgameshCaw/Caw#381
 - GilgameshCaw/Caw#382
 - GilgameshCaw/Caw#384
