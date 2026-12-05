@@ -24,7 +24,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 
 ## Upstream pull requests applied
 
-174 pull requests, as of lab branch commit fc136556 (2026-12-03). This list is updated automatically.
+174 pull requests, as of lab branch commit 42cc23de (2026-12-05). This list is updated automatically.
 
 - GilgameshCaw/Caw#48
 - GilgameshCaw/Caw#68
