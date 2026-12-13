@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Prints README.md for Caw-Lab/lab-status to stdout.
 # Usage: bash scripts/make-readme.sh <path to a clone of Caw-Lab/Caw that has the lab branch>
-# Upstream PR numbers come from lab merge commits named "Merge pull request #X from <owner>/upstream-N".
+# Upstream PR numbers come from lab merge commits named "Merge pull request #X from <owner>/<branch>",
+# where <branch> is upstream-N, merge-upstream-N or intake/pr-N.
 set -euo pipefail
 
 repo="$1"
@@ -9,7 +10,7 @@ head=$(git -C "$repo" rev-parse --short=8 lab)
 head_date=$(git -C "$repo" log -1 --format=%cs lab)
 
 list=$(git -C "$repo" log lab --merges --format='%s' \
-  | grep -oE 'from [^/ ]+/upstream-[0-9]+' \
+  | grep -oE 'from [^/ ]+/((merge-)?upstream-|intake/pr-)[0-9]+' \
   | grep -oE '[0-9]+$' \
   | sort -n -u \
   | sed 's|^|- GilgameshCaw/Caw#|')
