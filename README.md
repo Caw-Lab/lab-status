@@ -24,7 +24,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 
 ## Upstream pull requests applied
 
-208 pull requests, as of lab branch commit 66665f41 (2026-12-19). This list is updated automatically.
+218 pull requests, as of lab branch commit d7d9920b (2026-12-21). This list is updated automatically.
 
 - GilgameshCaw/Caw#48
 - GilgameshCaw/Caw#68
@@ -61,6 +61,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#190
 - GilgameshCaw/Caw#191
 - GilgameshCaw/Caw#193
+- GilgameshCaw/Caw#195
 - GilgameshCaw/Caw#196
 - GilgameshCaw/Caw#198
 - GilgameshCaw/Caw#199
@@ -115,6 +116,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#264
 - GilgameshCaw/Caw#265
 - GilgameshCaw/Caw#266
+- GilgameshCaw/Caw#268
 - GilgameshCaw/Caw#269
 - GilgameshCaw/Caw#270
 - GilgameshCaw/Caw#271
@@ -124,6 +126,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#277
 - GilgameshCaw/Caw#280
 - GilgameshCaw/Caw#281
+- GilgameshCaw/Caw#282
 - GilgameshCaw/Caw#285
 - GilgameshCaw/Caw#286
 - GilgameshCaw/Caw#288
@@ -153,6 +156,7 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#337
 - GilgameshCaw/Caw#338
 - GilgameshCaw/Caw#340
+- GilgameshCaw/Caw#341
 - GilgameshCaw/Caw#343
 - GilgameshCaw/Caw#344
 - GilgameshCaw/Caw#346
@@ -204,24 +208,30 @@ If the maintainer of GilgameshCaw/Caw objects to this node, we will stop it.
 - GilgameshCaw/Caw#410
 - GilgameshCaw/Caw#411
 - GilgameshCaw/Caw#412
+- GilgameshCaw/Caw#414
 - GilgameshCaw/Caw#415
 - GilgameshCaw/Caw#417
 - GilgameshCaw/Caw#422
 - GilgameshCaw/Caw#423
+- GilgameshCaw/Caw#427
 - GilgameshCaw/Caw#428
 - GilgameshCaw/Caw#429
 - GilgameshCaw/Caw#431
+- GilgameshCaw/Caw#433
 - GilgameshCaw/Caw#437
 - GilgameshCaw/Caw#438
 - GilgameshCaw/Caw#439
 - GilgameshCaw/Caw#441
 - GilgameshCaw/Caw#442
+- GilgameshCaw/Caw#444
+- GilgameshCaw/Caw#445
 - GilgameshCaw/Caw#446
 - GilgameshCaw/Caw#447
 - GilgameshCaw/Caw#449
 - GilgameshCaw/Caw#450
 - GilgameshCaw/Caw#454
 - GilgameshCaw/Caw#455
+- GilgameshCaw/Caw#456
 - GilgameshCaw/Caw#457
 - GilgameshCaw/Caw#459
 - GilgameshCaw/Caw#460
